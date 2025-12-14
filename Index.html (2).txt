@@ -1,0 +1,52 @@
+----- index.html -----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>KLauren Jewelry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <img src="logo.jpg" class="logo">
+ <h1>KLauren Jewelry</h1>
+</header>
+
+<section class="hero">
+ <h2>Elegant. Timeless. You.</h2>
+</section>
+
+<section class="gallery">
+ <img src="jewelry1.jpg">
+ <img src="jewelry2.jpg">
+ <img src="jewelry3.jpg">
+</section>
+
+<footer>
+ <p>© 2025 KLauren Jewelry</p>
+</footer>
+</body>
+</html>
+
+----- style.css -----
+body {
+ margin: 0;
+ font-family: Arial, sans-serif;
+ background: #111;
+ color: #e6c7a1;
+ text-align: center;
+}
+
+header {
+ padding: 20px;
+}
+
+.logo {
+ width: 120px;
+}
+
+.gallery img {
+ width: 250px;
+ margin: 15px;
+ border-radius: 12px;
+}
